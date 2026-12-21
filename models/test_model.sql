@@ -1,0 +1,1 @@
+SELECT current_date() AS DATE_DISPLAY
